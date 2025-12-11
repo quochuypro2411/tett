@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tết Việt – Bản Sắc Dân Tộc</title>
+    <!-- Nhúng Google Fonts cao cấp hơn -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;500&display=swap"
+        rel="stylesheet">
+
+    <style>
+        /* =========================================
+           1. THIẾT LẬP NÂNG CAO (ADVANCED SETUP)
+           ========================================= */
+        :root {
+            --red-premium: #C41E3A;
+            /* Đỏ nhung */
+            --gold-luxury: #D4AF37;
+            /* Vàng kim loại */
+            --cream-soft: #FFFDD0;
+            --text-dark: #2C061F;
+            --gradient-gold: linear-gradient(135deg, #FFD700, #FDB931);
+            --shadow-hard: 5px 5px 0px rgba(0, 0, 0, 0.2);
+            --shadow-soft: 0 10px 30px rgba(196, 30, 58, 0.15);
+
+            --font-art: 'Great Vibes', cursive;
+            --font-title: 'Playfair Display', serif;
+            --font-body: 'Montserrat', sans-serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: var(--font-body);
+            color: var(--text-dark);
+            background-color: var(--cream-soft);
+            background-image:
+                radial-gradient(circle at 100% 0%, rgba(212, 175, 55, 0.1) 10%, transparent 10.2%),
+                radial-gradient(circle at 0% 100%, rgba(196, 30, 58, 0.1) 10%, transparent 10.2%);
+            background-size: 50px 50px;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Hiệu ứng mượt mà */
+        .reveal {
+            animation: fadeInUp 1s ease-out forwards;
+            opacity: 0;
+            transform: translateY(30px);
+        }
+
+        .delay-1 {
+            animation-delay: 0.2s;
+        }
+
+        .delay-2 {
+            animation-delay: 0.4s;
+        }
+
+        .delay-3 {
+            animation-delay: 0.6s;
+        }
+
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* =========================================
+           2. HERO / BANNER (NÂNG CẤP)
+           ========================================= */
+        header {
+            height: 100vh;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            background: #000;
+        }
+
+        .banner-contain {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 1;
+        }
+
+        .banner-contain img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0.7;
+            transform: scale(1.1);
+            filter: brightness(0.8);
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 10;
+            text-align: center;
+            color: #fff;
+            border: 3px solid var(--gold-luxury);
+            padding: 4rem;
+            background: rgba(80, 0, 0, 0.6);
+            backdrop-filter: blur(8px);
+            box-shadow: 0 0 50px rgba(212, 175, 55, 0.3);
+            max-width: 900px;
+        }
+
+        .hero-title {
+            font-family: var(--font-art);
+            font-size: 7rem;
+            color: var(--gold-luxury);
+            line-height: 1;
+            margin-bottom: 20px;
+            text-shadow: 3px 3px 0px #8B0000;
+        }
+
+        .hero-subtitle {
+            font-family: var(--font-title);
+            font-size: 2rem;
+            text-transform: uppercase;
+            letter-spacing: 5px;
+            border-top: 1px solid rgba(255, 255, 255, 0.5);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.5);
+            padding: 10px 0;
+            display: inline-block;
+        }
+
+        /* Scroll indicator */
+        .scroll-down {
+            position: absolute;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 10;
+            color: #fff;
+            animation: bounce 2s infinite;
+        }
+
+        @keyframes bounce {
+
+            0%,
+            20%,
+            50%,
+            80%,
+            100% {
+                transform: translateX(-50%) translateY(0);
+            }
+
+            40% {
+                transform: translateX(-50%) translateY(-20px);
+            }
+
+            60% {
+                transform: translateX(-50%) translateY(-10px);
+            }
+        }
+
+        /* =========================================
+           3. GIỚI THIỆU (SANG TRỌNG)
+           ========================================= */
+        .intro {
+            padding: 6rem 0;
+            background: #fff;
+            text-align: center;
+        }
+
+        .section-heading {
+            font-family: var(--font-title);
+            font-size: 3rem;
+            color: var(--red-premium);
+            margin-bottom: 1rem;
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-heading::before,
+        .section-heading::after {
+            content: "";
+            position: absolute;
+            top: 50%;
+            width: 80px;
+            height: 2px;
+            background: var(--gold-luxury);
+        }
+
+        .section-heading::before {
+            right: 100%;
+            margin-right: 20px;
+        }
+
+        .section-heading::after {
+            left: 100%;
+            margin-left: 20px;
+        }
+
+        .intro p {
+            max-width: 800px;
+            margin: 0 auto;
+            font-size: 1.2rem;
+            line-height: 1.8;
+            color: #555;
+        }
+
+        /* =========================================
+           4. BỘ SƯU TẬP (GRID 4 CỘT)
+           ========================================= */
+        .gallery {
+            padding: 4rem 0 8rem;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2.5rem;
+        }
+
+        .item-card {
+            background: #fff;
+            border-radius: 20px 20px 0 0;
+            /* Bo góc trên */
+            overflow: hidden;
+            box-shadow: var(--shadow-soft);
+            transition: all 0.4s ease;
+            position: relative;
+            border-bottom: 5px solid var(--red-premium);
+        }
+
+        .item-card:hover {
+            transform: translateY(-15px);
+            box-shadow: 0 20px 40px rgba(196, 30, 58, 0.2);
+        }
+
+        .img-box {
+            height: 300px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .img-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s ease;
+        }
+
+        .item-card:hover .img-box img {
+            transform: scale(1.1);
+        }
+
+        /* Overlay hiệu ứng khi hover */
+        .img-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(to bottom, transparent 60%, rgba(196, 30, 58, 0.9));
+            opacity: 0;
+            transition: 0.4s;
+            display: flex;
+            align-items: flex-end;
+            justify-content: center;
+            padding-bottom: 20px;
+        }
+
+        .item-card:hover .img-overlay {
+            opacity: 1;
+        }
+
+        .overlay-text {
+            color: #fff;
+            font-weight: bold;
+            font-family: var(--font-title);
+            font-size: 1.2rem;
+        }
+
+        .content-box {
+            padding: 1.5rem;
+            text-align: center;
+        }
+
+        .item-title {
+            font-family: var(--font-title);
+            font-size: 1.5rem;
+            color: var(--red-premium);
+            margin-bottom: 0.5rem;
+            font-weight: 700;
+        }
+
+        .item-desc {
+            font-size: 0.9rem;
+            color: #666;
+            line-height: 1.6;
+        }
+
+        /* =========================================
+           5. FOOTER
+           ========================================= */
+        footer {
+            background: var(--red-premium);
+            color: #fff;
+            padding: 5rem 0;
+            text-align: center;
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%239C132D' fill-opacity='0.4'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+
+        .footer-logo {
+            font-family: var(--font-art);
+            font-size: 4rem;
+            color: var(--gold-luxury);
+            margin-bottom: 1rem;
+        }
+
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.8);
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        .footer-links a:hover {
+            color: var(--gold-luxury);
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- SECTION HER0 -->
+    <header>
+        <div class="banner-contain">
+            <img src="images/banner.png" alt="Banner Tết">
+        </div>
+        <div class="hero-content reveal">
+            <h1 class="hero-title">Xuân Ất Tỵ</h1>
+            <div class="hero-subtitle">Cung Chúc Tân Xuân - Vạn Sự Như Ý</div>
+        </div>
+        <div class="scroll-down">
+            ↓ Cuộn xuống để khám phá
+        </div>
+    </header>
+
+    <!-- SECTION INTRO -->
+    <section class="intro">
+        <div class="container reveal delay-1">
+            <h2 class="section-heading">Nét Đẹp Cổ Truyền</h2>
+            <p>
+                Tết đến xuân về là dịp để đất trời giao hòa, lòng người hân hoan.
+                Từng nhành hoa, từng món ăn ngày Tết đều chứa đựng những ý nghĩa sâu sắc,
+                gửi gắm ước vọng về một năm mới sung túc, bình an và hạnh phúc.
+            </p>
+        </div>
+    </section>
+
+    <!-- SECTION GALLERY -->
+    <section class="gallery">
+        <div class="container">
+            <h2 class="section-heading text-center" style="display:block; text-align:center; margin-bottom: 3rem;">Hương
+                Sắc Mùa Xuân</h2>
+
+            <div class="grid">
+                <!-- 1. Bánh Chưng -->
+                <div class="item-card reveal delay-1">
+                    <div class="img-box">
+                        <img src="images/banh_chung.png" alt="Bánh Chưng">
+                        <div class="img-overlay"><span class="overlay-text">Đất Trời Vuông Tròn</span></div>
+                    </div>
+                    <div class="content-box">
+                        <h3 class="item-title">Bánh Chưng Xanh</h3>
+                        <p class="item-desc">Món bánh linh hồn của ngày Tết, tượng trưng cho đất mẹ bao la, mang ý nghĩa
+                            biết ơn tổ tiên và thiên nhiên.</p>
+                    </div>
+                </div>
+
+                <!-- 2. Bánh Dày -->
+                <div class="item-card reveal delay-2">
+                    <div class="img-box">
+                        <img src="images/banh_day.png" alt="Bánh Dày">
+                        <div class="img-overlay"><span class="overlay-text">Trắng Trong Tinh Khiết</span></div>
+                    </div>
+                    <div class="content-box">
+                        <h3 class="item-title">Bánh Dày</h3>
+                        <p class="item-desc">Tượng trưng cho vòm trời, sự viên mãn và thuần khiết. Cùng với bánh chưng
+                            tạo nên sự hòa hợp âm dương.</p>
+                    </div>
+                </div>
+
+                <!-- 3. Hoa Đào -->
+                <div class="item-card reveal delay-3">
+                    <div class="img-box">
+                        <img src="images/hoa_dao.png" alt="Hoa Đào">
+                        <div class="img-overlay"><span class="overlay-text">Sắc Thắm Miền Bắc</span></div>
+                    </div>
+                    <div class="content-box">
+                        <h3 class="item-title">Hoa Đào</h3>
+                        <p class="item-desc">Loài hoa báo hiệu xuân về phương Bắc. Sắc đỏ hồng xua đuổi tà ma, mang lại
+                            may mắn và sinh khí.</p>
+                    </div>
+                </div>
+
+                <!-- 4. Hoa Mai -->
+                <div class="item-card reveal delay-1">
+                    <div class="img-box">
+                        <img src="images/hoa_mai.png" alt="Hoa Mai">
+                        <div class="img-overlay"><span class="overlay-text">Phú Quý Phương Nam</span></div>
+                    </div>
+                    <div class="content-box">
+                        <h3 class="item-title">Hoa Mai Vàng</h3>
+                        <p class="item-desc">Sắc vàng rực rỡ tượng trưng cho sự giàu sang, phú quý. Mai vàng nở rộ là
+                            điềm báo một năm phát tài.</p>
+                    </div>
+                </div>
+
+                <!-- 5. Mâm Ngũ Quả -->
+                <div class="item-card reveal delay-2">
+                    <div class="img-box">
+                        <img src="images/mam_ngu_qua.png" alt="Mâm Ngũ Quả">
+                        <div class="img-overlay"><span class="overlay-text">Cầu Sung Vừa Đủ Xài</span></div>
+                    </div>
+                    <div class="content-box">
+                        <h3 class="item-title">Mâm Ngũ Quả</h3>
+                        <p class="item-desc">Năm loại trái cây dâng lên bàn thờ tổ tiên, thể hiện ước muốn "Phúc, Quý,
+                            Thọ, Khang, Ninh".</p>
+                    </div>
+                </div>
+
+                <!-- 6. Bao Lì Xì -->
+                <div class="item-card reveal delay-3">
+                    <div class="img-box">
+                        <img src="images/bao_li_xi.png" alt="Bao Lì Xì">
+                        <div class="img-overlay"><span class="overlay-text">Trao Gửi May Mắn</span></div>
+                    </div>
+                    <div class="content-box">
+                        <h3 class="item-title">Bao Lì Xì Đỏ</h3>
+                        <p class="item-desc">Những phong bao đỏ thắm trao tay nhau, gửi gắm lời chúc sức khỏe, may mắn
+                            và tài lộc cho năm mới.</p>
+                    </div>
+                </div>
+
+                <!-- 7. Mứt Tết -->
+                <div class="item-card reveal delay-1">
+                    <div class="img-box">
+                        <img src="images/mut_tet.png" alt="Mứt Tết">
+                        <div class="img-overlay"><span class="overlay-text">Ngọt Ngào Đón Khách</span></div>
+                    </div>
+                    <div class="content-box">
+                        <h3 class="item-title">Khay Mứt Tết</h3>
+                        <p class="item-desc">Đủ vị chua cay mặn ngọt, như hương vị cuộc sống. Khách đến nhà nhâm nhi
+                            miếng mứt gừng, uống tách trà nóng.</p>
+                    </div>
+                </div>
+
+                <!-- 8. Ông Đồ -->
+                <div class="item-card reveal delay-2">
+                    <div class="img-box">
+                        <img src="images/phong_canh_tet.png" alt="Phố Ông Đồ">
+                        <div class="img-overlay"><span class="overlay-text">Nét Bút Cho Chữ</span></div>
+                    </div>
+                    <div class="content-box">
+                        <h3 class="item-title">Du Xuân Phố Tết</h3>
+                        <p class="item-desc">Hình ảnh ông Đồ già bên mực tàu giấy đỏ, cho chữ cầu mong học hành tấn tới,
+                            gia đạo bình an.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container reveal">
+            <div class="footer-logo">Tết 2025</div>
+            <p style="font-size: 1.2rem; margin-bottom: 2rem;">Chúc mừng năm mới – An khang thịnh vượng – Vạn sự như ý
+            </p>
+            <div class="footer-links">
+                <a href="#">Trang Chủ</a>
+                <a href="#">Về Chúng Tôi</a>
+                <a href="#">Liên Hệ</a>
+            </div>
+            <div style="margin-top: 3rem; opacity: 0.6; font-size: 0.8rem;">
+                Design with ❤️ by AI Assistant
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
